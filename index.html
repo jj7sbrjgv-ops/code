@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Explainer - コード解説アプリ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚡ Code Explainer</h1>
+            <p>コードを貼り付けて、構造と機能を理解しよう</p>
+        </header>
+
+        <main>
+            <section class="input-section">
+                <div class="section-title">
+                    <h2>📝 コードを入力</h2>
+                    <span id="languageLabel" class="language-label">言語: 未検出</span>
+                </div>
+                
+                <div class="code-editor">
+                    <textarea 
+                        id="codeInput" 
+                        placeholder="ここにコードを貼り付けてください..."
+                        spellcheck="false"
+                    ></textarea>
+                </div>
+
+                <div class="button-group">
+                    <button id="analyzeBtn" class="btn btn-primary">🔍 解析する</button>
+                    <button id="sampleBtn" class="btn btn-secondary">📋 サンプル</button>
+                    <button id="clearBtn" class="btn btn-secondary">🗑️ クリア</button>
+                </div>
+            </section>
+
+            <section class="results-section">
+                <div class="section-title">
+                    <h2>📊 解析結果</h2>
+                </div>
+
+                <div id="placeholder" class="placeholder">
+                    <p>コードを入力して「解析する」をクリックしてください</p>
+                </div>
+
+                <div id="results" class="results" style="display: none;">
+                    <div class="result-card">
+                        <h3>📌 概要</h3>
+                        <p id="summary"></p>
+                    </div>
+
+                    <div class="result-card">
+                        <h3>💻 言語情報</h3>
+                        <div id="languageInfo"></div>
+                    </div>
+
+                    <div class="result-card">
+                        <h3>🏗️ コード構造</h3>
+                        <div id="structureInfo"></div>
+                    </div>
+
+                    <div class="result-card">
+                        <h3>📋 行ごとの説明</h3>
+                        <div id="lineByLine"></div>
+                    </div>
+
+                    <div class="result-card">
+                        <h3>💡 ヒントと改善点</h3>
+                        <ul id="tips"></ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Made with ❤️ for developers</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
